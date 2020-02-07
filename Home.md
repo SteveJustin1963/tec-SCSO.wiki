@@ -33,4 +33,10 @@ https://hackaday.io/project/162998-the-rise-and-fall-of-pulses/log/158143-strobo
 
 https://hackaday.io/project/167292-8-ghz-sampling-oscilloscope
 
+https://en.wikipedia.org/wiki/Successive_approximation_ADC
+
+https://en.wikipedia.org/wiki/Stroboscopic_effect
+
+
+
 ## Iterate, new hypotheses or predictions
